@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#FDFDFD">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="College Academic Calendar"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:layout_gravity="center"
+        android:layout_marginBottom="20dp"
+        android:textColor="#2C3E50"/>
+
+    <CalendarView
+        android:id="@+id/collegeCalendar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:focusedMonthDateColor="#FF0000"
+        android:selectedWeekBackgroundColor="#EAECEE" />
+
+    <TextView
+        android:id="@+id/tvEventDetail"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30dp"
+        android:gravity="center"
+        android:text="Select a date to view events"
+        android:textSize="18sp"
+        android:textColor="#E74C3C"
+        android:textStyle="italic" />
+
+</LinearLayout>
